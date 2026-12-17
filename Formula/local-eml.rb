@@ -3,28 +3,28 @@
 class LocalEml < Formula
   desc "Private, local archive and viewer for .eml email files"
   homepage "https://local-eml.runfridge.dev/"
-  version "0.20.0"
+  version "0.21.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/hwhang0917/local-eml/releases/download/v0.20.0/local-eml-darwin-arm64"
-      sha256 "a5a99a2206ba089bd6c74eba5916da52efbe6739e56c07c1eb9b98862b7fdafd"
+      url "https://github.com/hwhang0917/local-eml/releases/download/v0.21.0/local-eml-darwin-arm64"
+      sha256 "94a67f71c3702172672a62a43848e88def0704439428b37eca592b7a063870eb"
     end
     on_intel do
-      url "https://github.com/hwhang0917/local-eml/releases/download/v0.20.0/local-eml-darwin-amd64"
-      sha256 "0307df8dfd571411547eab9588a4b0536d0cce19f0e88a9d0007b6d142515932"
+      url "https://github.com/hwhang0917/local-eml/releases/download/v0.21.0/local-eml-darwin-amd64"
+      sha256 "abfa241bebfe3f2a04aa75bb53f8cc7b7c500d780665bac387710ce7c8d2cfae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hwhang0917/local-eml/releases/download/v0.20.0/local-eml-linux-arm64"
-      sha256 "2fce78676e41b8050dae39a22af6464af3e0ebac876a37ee3ff7578643827ea2"
+      url "https://github.com/hwhang0917/local-eml/releases/download/v0.21.0/local-eml-linux-arm64"
+      sha256 "e969ae0d8550f19b4e107401decd24311e92122828d2f229e9f1b76308b2038a"
     end
     on_intel do
-      url "https://github.com/hwhang0917/local-eml/releases/download/v0.20.0/local-eml-linux-amd64"
-      sha256 "c54c032c7ab67986b3864cb7639a2e785532ae1a7a5572b87905e76d058f949d"
+      url "https://github.com/hwhang0917/local-eml/releases/download/v0.21.0/local-eml-linux-amd64"
+      sha256 "cc93ae1d8ed4eaedad0a820abb975ad360ef7406af0f5948fa5326923bf5bd5f"
     end
   end
 
